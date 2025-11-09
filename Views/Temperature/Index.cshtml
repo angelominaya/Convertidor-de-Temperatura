@@ -1,0 +1,14 @@
+﻿@{
+    ViewData["Title"] = "Conversor de Temperatura";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<form asp-controller="Temperature" asp-action="Transform" method="post" class="mt-4">
+    <div class="form-group">
+        <label for="celsius">Temperatura en °C:</label>
+        <input type="number" step="any" class="form-control" id="celsius" name="celsius" required />
+    </div>
+
+    <button type="submit" class="btn btn-primary mt-3">Convertir</button>
+</form>

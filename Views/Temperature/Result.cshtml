@@ -1,0 +1,15 @@
+﻿@model ConvertidorTemperatura.Models.Temperature
+
+@{
+    ViewData["Title"] = "Resultado de la Conversión";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<div class="card mt-4" style="max-width: 400px;">
+    <div class="card-body">
+        <p><strong>Temperatura en Celsius:</strong> @Model.Celsius °C</p>
+        <p><strong>Temperatura en Fahrenheit:</strong> @Model.Fahrenheit °F</p>
+        <a asp-action="Index" class="btn btn-secondary mt-3">Nueva Conversión</a>
+    </div>
+</div>
